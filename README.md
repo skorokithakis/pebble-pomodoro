@@ -6,6 +6,9 @@ Work lasts 25 minutes and a short break 5 minutes. After 4 completed work interv
 minute long break. The watch vibrates when an interval ends and waits for you to start the next
 one. The timer continues while the app is closed, and the launcher shows its state.
 
+Install it from the [Pebble Appstore](https://apps.repebble.com/637b835294c0429b94a4c370), where it
+is listed as Pomodoro Round.
+
 ## Controls
 
 | Input | Action |

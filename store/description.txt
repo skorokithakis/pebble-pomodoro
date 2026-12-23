@@ -1,0 +1,5 @@
+A simple Pomodoro timer for Pebble Round 2. Work for 25 minutes, then take a 5 minute break. After 4 work intervals, you get a 15 minute break.
+
+The watch vibrates when an interval ends, and the next one starts only when you press a button. The timer keeps running when you close the app, and the launcher shows the time left.
+
+Select or tap: start, pause or resume. Up: restart the interval. Down: skip to the next one.
